@@ -45,3 +45,4 @@ async function istekGonder(yontem, yol, veri) {
   if (!cevap.ok) throw new BulutHatasi(`HTTP ${cevap.status}: ${metin}`, cevap.status);
   return metin ? JSON.parse(metin) : null;
 }
+await arizaBildir("Lab 1", "PC-05", "Klavye çalışmıyor")
